@@ -1,0 +1,17 @@
+{
+  "name": "Wallpapers",
+  "updated": "2026-12-22",
+  "base": "https://ptlrudra0.github.io/wallpapers/",
+  "photos": [
+    { "file": "B1-seatrain-dusk.jpg", "url": "https://ptlrudra0.github.io/wallpapers/B1-seatrain-dusk.jpg" },
+    { "file": "B2-haku.jpg", "url": "https://ptlrudra0.github.io/wallpapers/B2-haku.jpg" },
+    { "file": "B3-howl.jpg", "url": "https://ptlrudra0.github.io/wallpapers/B3-howl.jpg" },
+    { "file": "B5-kiki-city.jpg", "url": "https://ptlrudra0.github.io/wallpapers/B5-kiki-city.jpg" },
+    { "file": "B6-yourname.jpg", "url": "https://ptlrudra0.github.io/wallpapers/B6-yourname.jpg" },
+    { "file": "C1-rome.jpg", "url": "https://ptlrudra0.github.io/wallpapers/C1-rome.jpg" },
+    { "file": "C2-daikanransha.jpg", "url": "https://ptlrudra0.github.io/wallpapers/C2-daikanransha.jpg" },
+    { "file": "C3-duisburg.jpg", "url": "https://ptlrudra0.github.io/wallpapers/C3-duisburg.jpg" },
+    { "file": "C4-lanterns.jpg", "url": "https://ptlrudra0.github.io/wallpapers/C4-lanterns.jpg" },
+    { "file": "C5-joi.jpg", "url": "https://ptlrudra0.github.io/wallpapers/C5-joi.jpg" }
+  ]
+}

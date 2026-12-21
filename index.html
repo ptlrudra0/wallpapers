@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Wallpapers</title>
+<style>
+  :root {
+    --paper: #f4f2ee;
+    --ink: #171614;
+    --muted: #5f5b54;
+    --edge: #e3ded5;
+    --accent: #9a4a2f;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 34px 18px 64px;
+  }
+  header { margin-bottom: 26px; }
+  .rule {
+    width: 34px;
+    height: 2px;
+    background: var(--accent);
+    margin-bottom: 16px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .note {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 34em;
+  }
+  .note b { color: var(--ink); font-weight: 600; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (min-width: 620px) {
+    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  }
+  @media (min-width: 1000px) {
+    .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+  }
+  .tile {
+    display: block;
+    background: var(--edge);
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 1px 1px rgba(23, 22, 20, 0.07), 0 6px 14px rgba(23, 22, 20, 0.05);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tile:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .tile img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1320 / 2868;
+    object-fit: cover;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="rule" aria-hidden="true"></div>
+    <h1>Wallpapers</h1>
+    <p class="note">Tap a photo to open it full size, then long-press it and choose <b>Save to Photos</b>.</p>
+  </header>
+  <section class="grid">
+    <a class="tile" href="B1-seatrain-dusk.jpg"><img src="B1-seatrain-dusk.jpg" alt="Wallpaper 1" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="B2-haku.jpg"><img src="B2-haku.jpg" alt="Wallpaper 2" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="B3-howl.jpg"><img src="B3-howl.jpg" alt="Wallpaper 3" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="B5-kiki-city.jpg"><img src="B5-kiki-city.jpg" alt="Wallpaper 4" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="B6-yourname.jpg"><img src="B6-yourname.jpg" alt="Wallpaper 5" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="C1-rome.jpg"><img src="C1-rome.jpg" alt="Wallpaper 6" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="C2-daikanransha.jpg"><img src="C2-daikanransha.jpg" alt="Wallpaper 7" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="C3-duisburg.jpg"><img src="C3-duisburg.jpg" alt="Wallpaper 8" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="C4-lanterns.jpg"><img src="C4-lanterns.jpg" alt="Wallpaper 9" loading="lazy" decoding="async" width="1320" height="2868"></a>
+    <a class="tile" href="C5-joi.jpg"><img src="C5-joi.jpg" alt="Wallpaper 10" loading="lazy" decoding="async" width="1320" height="2868"></a>
+  </section>
+</main>
+</body>
+</html>
